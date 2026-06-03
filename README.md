@@ -1,4 +1,4 @@
-# 🎬 Dateien umbenennen, easy peasy lemon squeezy
+# 🎬 Rename Files, easy peasy lemon squeezy
 
 **tl;dr:**
 ``` 
@@ -7,41 +7,40 @@ python -m streamlit run rename_me.py
 ``` 
 🥤 🥤 🥤
 
-Ein minimalistisches, webbasiertes Python-Tool auf Basis von **Streamlit**, um chaotisch benannte Video-Dateien (z. B. aus Aufnahmen oder Downloads) im Handumdrehen in ein sauberes, chronologisches **S01E0X**-Schema für Plex, Jellyfin oder Kodi umzubenennen.
+A minimalist, web-based Python tool powered by Streamlit to rename chaotically named video files (e.g., from recordings or downloads) into a clean, chronological S01E0X schema for Plex, Jellyfin, or Kodi in no time.
 
-Das Tool erkennt automatisch Standard-Nummerierungen in Klammern wie `xyz.ts`, `xyz (1).ts`, `xyz (2).ts` und sortiert sie intelligent vor dem Umbenennen.
-
+The tool automatically recognizes standard numbering in parentheses like xyz.ts, xyz (1).ts, xyz (2).ts and intelligently sorts them before renaming.
 
 ## ✨ Features
 
-- **Live-Vorschau:** Gib den Ordnerpfad und den neuen Namen ein und das Tool dir sofort eine Vorher-Nachher-Tabelle, bevor Änderungen vorgenommen werden.
-- **Intelligente Sortierung:** Basisdateien ohne Klammer (`xyz.ts`) werden automatisch als Episode 1 (`S01E01`) gewertet, gefolgt von `(1)` als Episode 2 usw.
+-**Live Preview: Enter the folder path and the new name, and the tool will immediately show you a before-and-after table before any changes are made.
 
+-**Intelligent Sorting: Base files without parentheses (xyz.ts) are automatically treated as Episode 1 (S01E01), followed by (1) as Episode 2, and so on.
 
 ## 🛠️ Installation & Setup
 
 ### 
-1. Repository klonen
+1. Clone the repository
 ``` 
 git clone https://github.com/kick-ban-ignore/rename_me.git
 ``` 
 
-2. Abhängigkeiten installieren
-Das Tool benötigt Python (getestet mit Python 3.10+) und Streamlit. Installiere Streamlit einfach über dein Terminal:
+2. Install dependencies
+The tool requires Python (tested with Python 3.10+) and Streamlit. Simply install Streamlit via your terminal:
 ```Bash
 pip install streamlit
 ``` 
 
-3. Anwendung starten
+3. Launch the application
 
-Starte die Streamlit-App mit folgendem Befehl in deinem Projektordner:
+Launch the Streamlit app with the following command in your project folder:
 ``` Bash
 streamlit run rename_me.py
 ``` 
-Falls streamlit als Befehl nicht direkt in deinem PATH gefunden wird, nutze einfach den direkten Aufruf über Python:
+If the streamlit command is not found directly in your PATH, just use the direct call via Python:
 ``` Bash
 python -m streamlit run rename_me.py
 ``` 
-Es öffnet sich automatisch ein neues Fenster in deinem Standard-Webbrowser (üblicherweise unter http://localhost:8501).
+A new window will automatically open in your default web browser (usually at http://localhost:8501).
 
 Made in Berlin by Max, ❤️ and ☕and some AI for making text more readable 🤖.
